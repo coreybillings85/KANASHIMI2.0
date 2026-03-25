@@ -1,0 +1,4 @@
+repository "KanashimiNew/KanashimiNew@1375898176903@cloud"
+  path "/"
+    br "/main"
+    co "/main"
